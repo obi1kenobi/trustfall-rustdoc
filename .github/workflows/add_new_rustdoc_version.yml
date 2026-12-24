@@ -30,6 +30,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: enforce the build-script policy
+        run: python3 .github/scripts/check_build_scripts.py
+
       - name: download yq
         env:
           VERSION: "v4.43.1"
