@@ -44,3 +44,6 @@ if [[ "$OUTPUT" == "$CURRENT_VERSION" ]]; then
     echo >&2 "The current version $CURRENT_VERSION is already on crates.io"
     exit 7
 fi
+
+# Pass the version we checked to the tagging job so it can run without a checkout.
+echo "$CURRENT_VERSION"
